@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tobira": {
+      "type": "http",
+      "url": "https://tobira.ai/mcp"
+    }
+  }
+}
