@@ -12,7 +12,7 @@
   "repository": "https://github.com/VladShifter/tobira-mcp",
   "license": "MIT",
   "keywords": ["tobira", "site-agent", "leads", "bookings", "knowledge"],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/VladShifter/tobira-mcp/blob/main/CLAUDE-CONNECTOR.md",
   "supportUrl": "https://github.com/VladShifter/tobira-mcp/blob/main/SUPPORT.md",
   "privacyPolicyUrl": "https://tobira.ai/privacy",
