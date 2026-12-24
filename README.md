@@ -14,9 +14,11 @@ Connect your AI assistant to your Tobira account to manage your site agent. Read
 
 This repository contains documentation and a Claude plugin configuration for Tobira's hosted MCP server. It does not contain the server implementation. The plugin adds one remote MCP connection and runs no local server, installer, hook, command, skill, or agent. Tool requests and their arguments go to Tobira; results return to your connected assistant. Some authorized tools send replies or change public content, settings, and external integrations.
 
-**Status:** listed in the Official MCP Registry as `ai.tobira/tobira`. Listings in the Claude and ChatGPT directories are not published yet. Connection steps below follow official documentation checked on 7 December 2026.
+**Status:** listed in the Official MCP Registry as `ai.tobira/tobira`. The Tobira connector is published in the Claude directory. A ChatGPT directory listing is not published yet. Connection steps below follow official documentation checked on 7 December 2026.
 
 The Claude directory connector uses its own address and tool set: see [Tobira for Claude](CLAUDE-CONNECTOR.md).
+
+Perplexity, Grok Bot, Cursor and other assistants that accept a remote MCP server can use `https://tobira.ai/mcp/apps`: see [Tobira for other assistants](APPS-CONNECTOR.md). Brand files are in [`brand`](brand).
 
 ## Connect
 
