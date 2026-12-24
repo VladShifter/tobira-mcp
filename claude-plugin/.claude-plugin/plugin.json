@@ -1,0 +1,20 @@
+{
+  "name": "tobira",
+  "displayName": "Tobira",
+  "version": "1.1.0",
+  "description": "Set up and run your website's AI agent from Claude: leads, bookings, conversations and knowledge.",
+  "author": {
+    "name": "Tobira",
+    "email": "hello@tobira.ai",
+    "url": "https://tobira.ai"
+  },
+  "homepage": "https://tobira.ai",
+  "repository": "https://github.com/VladShifter/tobira-mcp",
+  "license": "MIT",
+  "keywords": ["tobira", "site-agent", "leads", "bookings", "knowledge"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://github.com/VladShifter/tobira-mcp/blob/main/CLAUDE-CONNECTOR.md",
+  "supportUrl": "https://github.com/VladShifter/tobira-mcp/blob/main/SUPPORT.md",
+  "privacyPolicyUrl": "https://tobira.ai/privacy",
+  "termsOfServiceUrl": "https://tobira.ai/terms"
+}
