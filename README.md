@@ -69,9 +69,9 @@ You need a Tobira account and an owned agent. Complete OAuth in the browser as t
 
 ### Claude plugin package
 
-The package uses `.claude-plugin/plugin.json` for metadata and the root `.mcp.json` for the remote connection. No marketplace manifest is needed for a single plugin submitted directly from its repository. [Plugin structure](https://claude.com/docs/plugins/build), [directory submission](https://claude.com/docs/plugins/submit).
+The package is in [`claude-plugin`](claude-plugin). It holds the plugin's metadata, its own README and one remote connection, `https://tobira.ai/mcp/claude`, the same address and tool set as the Claude directory connector. [Plugin structure](https://claude.com/docs/plugins/build), [directory submission](https://claude.com/docs/plugins/submit).
 
-In Claude chat and Cowork, the plugin's remote server appears under its **Connectors** and still needs connection and OAuth. Claude Code uses the remote connection directly. Adding the direct MCP connection and the plugin is unnecessary duplication; choose one. [Remote MCP support by surface](https://claude.com/docs/plugins/build).
+Claude chat and Cowork show the plugin's remote server under its **Connectors**, where you connect it and sign in. Adding the connector and the plugin is unnecessary duplication; choose one. [Remote MCP support by surface](https://claude.com/docs/plugins/build).
 
 ## Tool reference
 
