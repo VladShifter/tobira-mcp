@@ -1,0 +1,14 @@
+{
+  "name": "tobira",
+  "version": "1.0.0",
+  "description": "Set up and run your website's AI agent from a chat: leads, bookings, conversations and knowledge.",
+  "author": {
+    "name": "Tobira",
+    "email": "hello@tobira.ai"
+  },
+  "homepage": "https://tobira.ai",
+  "repository": "https://github.com/VladShifter/tobira-mcp",
+  "license": "MIT",
+  "keywords": ["tobira", "site-agent", "leads", "bookings", "knowledge"],
+  "logo": "assets/logo.png"
+}
