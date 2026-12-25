@@ -192,4 +192,4 @@ Email [hello@tobira.ai](mailto:hello@tobira.ai) or open a [GitHub issue](https:/
 
 ## License
 
-[MIT](LICENSE), copyright 2026 Tobira. The hosted Tobira service remains subject to its Terms.
+[MIT](LICENSE), copyright 2026 Tobira. The license covers the files in this repository. It does not cover the Tobira name and logo. The hosted Tobira service is not part of this repository and remains subject to its Terms.
