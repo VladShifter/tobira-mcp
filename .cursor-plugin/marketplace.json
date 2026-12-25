@@ -1,0 +1,17 @@
+{
+  "name": "tobira",
+  "owner": {
+    "name": "Tobira",
+    "email": "hello@tobira.ai"
+  },
+  "metadata": {
+    "description": "Tobira plugins"
+  },
+  "plugins": [
+    {
+      "name": "tobira",
+      "source": "cursor-plugin",
+      "description": "Set up and run your website's AI agent from a chat: leads, bookings, conversations and knowledge."
+    }
+  ]
+}

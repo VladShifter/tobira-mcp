@@ -73,6 +73,10 @@ The package is in [`claude-plugin`](claude-plugin). It holds the plugin's metada
 
 Claude chat and Cowork show the plugin's remote server under its **Connectors**, where you connect it and sign in. Adding the connector and the plugin is unnecessary duplication; choose one. [Remote MCP support by surface](https://claude.com/docs/plugins/build).
 
+### Cursor plugin package
+
+The package is in [`cursor-plugin`](cursor-plugin). It holds the plugin's metadata, its own README and one remote connection, `https://tobira.ai/mcp/apps`. The connection is described in [Tobira for other assistants](APPS-CONNECTOR.md).
+
 ## Tool reference
 
 This is the union of tools registered in the inspected source snapshot, **`f200bf336f0e70aa9730411f82f84e9ac2b37461`**, including imported modules, dynamic AI visibility bindings, and the connection-setup server. Your actual tool list depends on the selected agent, authentication, permissions, feature availability, and rollout. A listed tool can be unavailable or return a dashboard link instead of performing an action. This inventory does not certify every operation in production.
